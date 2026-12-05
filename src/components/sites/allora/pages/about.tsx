@@ -151,7 +151,7 @@ export function AboutPage() {
         <div className="padding-global">
           <div className="_12-col-grid">
             <div id="w-node-_5e077714-1c21-4213-be37-36c21a9c8f85-1a9c8f82" className="margin-r-48 is-mobile-b-32">
-              <img src={design.leadership} loading="lazy" alt="Bússola sobre uma mesa de madeira, junto a uma janela" className="radius-12 image-cover ceo-portrait" />
+              <img src={design.leadership} loading="lazy" alt="Nara Machado, CEO e Diretora-Geral da ALLORA" className="radius-12 image-cover ceo-portrait" />
             </div>
             <div id="w-node-_5e077714-1c21-4213-be37-36c21a9c8f87-1a9c8f82">
               <Tag>Liderança</Tag>

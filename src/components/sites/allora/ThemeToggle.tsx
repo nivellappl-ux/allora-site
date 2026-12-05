@@ -5,7 +5,8 @@
 
 export const THEME_KEY = "allora-theme";
 
-export const THEME_SCRIPT = `try{var t=localStorage.getItem("${THEME_KEY}");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+// Dark by default; white only when the visitor chose it before.
+export const THEME_SCRIPT = `(function(){var t=null;try{t=localStorage.getItem("${THEME_KEY}")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})();`;
 
 function toggleTheme() {
   const root = document.documentElement;

@@ -162,7 +162,7 @@ export const projects: Project[] = [
     title: "Papel Semente Angola",
     text: "Transformamos papel em vida através de materiais reciclados e plantáveis que unem comunicação sustentável e economia circular.",
     tag: "Economia circular",
-    img: `${E}/projeto-papel-semente.webp`,
+    img: `${E}/projeto-papel-semente-arvore.webp`,
     meta: ["Angola", "Reciclado", "Plantável"],
   },
   {
@@ -334,7 +334,7 @@ export const design = {
   ],
   servicesHero: `${D}/697685487a257626696fdbe1_courses-hero-img.avif`,
   projectsHero: `${A}/forum-plateia.jpg`,
-  leadership: `${E}/lideranca-bussola.webp`,
+  leadership: `${A}/nara-machado.jpg`,
 };
 
 /** Fórum Nacional de Negócios Sustentáveis (source: allora.ao). */

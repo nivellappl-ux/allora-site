@@ -113,7 +113,10 @@ html[data-theme="dark"] .nav-menu {
   html { font-size: calc(100vw / 66); }
 }
 @media (max-width: 767px) {
-  html { font-size: calc(100vw / 25); }
+  /* Phones: about 10% smaller than the original design; capped so wide phones do not balloon. */
+  html { font-size: min(calc(100vw / 27.5), 17px); }
+  /* iOS zooms into fields with text under 16px. */
+  input, select, textarea { font-size: max(16px, 1rem) !important; }
 }
 
 /* ======================================================== red texture backgrounds
@@ -357,7 +360,7 @@ html[data-theme="dark"] .nav-link.w-dropdown-toggle.w--open {
 .nav-link.w-dropdown-toggle:hover { color: var(--content-brand); }
 
 /* ================================================================ ESG backdrop
-   Faint, fixed motifs behind every page (5–10 % opacity, never over the content). */
+   Faint, fixed motifs behind every page (8–13 % opacity, never over the content). */
 .page-wrapper { position: relative; z-index: 1; }
 .esg-backdrop {
   position: fixed;
@@ -366,9 +369,9 @@ html[data-theme="dark"] .nav-link.w-dropdown-toggle.w--open {
   pointer-events: none;
   overflow: hidden;
   color: var(--content-primary);
-  opacity: 0.05;
+  opacity: 0.08;
 }
-html[data-theme="dark"] .esg-backdrop { opacity: 0.08; }
+html[data-theme="dark"] .esg-backdrop { opacity: 0.13; }
 .esg-backdrop svg { width: 100%; height: 100%; display: block; }
 .esg-grid line { stroke: currentColor; stroke-width: 0.6; }
 .esg-nodes circle { fill: var(--content-brand); transform-box: fill-box; transform-origin: center; animation: esg-pulse 6s ease-in-out infinite; }
