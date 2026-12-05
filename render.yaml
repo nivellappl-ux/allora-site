@@ -1,0 +1,20 @@
+# Render Blueprint: site ALLORA (Next.js, output "standalone").
+# Render → New → Blueprint → escolher o repositório com este ficheiro.
+services:
+  - type: web
+    name: allora-site
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: master
+    autoDeploy: true
+    buildCommand: npm ci && npm run build && cp -r public .next/standalone/ && cp -r .next/static .next/standalone/.next/
+    startCommand: node .next/standalone/server.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.1
+      - key: HOSTNAME
+        value: 0.0.0.0
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"

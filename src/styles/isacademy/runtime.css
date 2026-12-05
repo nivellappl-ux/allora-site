@@ -1,0 +1,18 @@
+/* Styles required by the React runtime that replaces Webflow's JS. */
+
+/* Webflow hides list/tab/form-state elements until its JS runs; keep the same defaults. */
+.w-form-done,
+.w-form-fail {
+  display: none;
+}
+
+/* Finsweet list: items outside the current page/filter are hidden by the runtime. */
+[fs-list-element="list"] > .is-fs-hidden {
+  display: none !important;
+}
+[fs-list-element="empty"] {
+  display: none;
+}
+[fs-list-element="empty"].is-fs-visible {
+  display: flex;
+}

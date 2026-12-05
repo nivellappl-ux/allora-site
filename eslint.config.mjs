@@ -5,6 +5,11 @@ import nextTs from "eslint-config-next/typescript";
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
+  {
+    // Cloned site markup keeps the source's <img> elements (exact srcset, sizes and crops).
+    files: ["src/components/sites/**/*.tsx"],
+    rules: { "@next/next/no-img-element": "off" },
+  },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:
@@ -12,6 +17,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Research evidence (downloaded source bundles) and Node build scripts.
+    "docs/**",
+    "scripts/**",
   ]),
 ]);
 
